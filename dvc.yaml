@@ -1,0 +1,8 @@
+stages:
+  train_yolo:
+    cmd: python train.py
+    deps:
+    - labels
+    - train.py
+    outs:
+    - model.ph
