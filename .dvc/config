@@ -1,4 +1,1 @@
-[core]
-    remote = test_folder
-['remote "test_folder"']
-    url = D:\ML_tools_test_data
+

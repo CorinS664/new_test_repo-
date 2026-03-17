@@ -1,6 +1,6 @@
 stages:
   train_yolo:
-    cmd: python train.py
+    cmd: py train.py
     deps:
     - labels
     - train.py
